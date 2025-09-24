@@ -12,7 +12,7 @@ Official implementation of ReFine:
 
 ---
 
-## 📂 Run the Code
+## 📂 Synthetic data generation(Component 1)
 
 ### :one: Rule Extraction & Generation
 Extract & generate rules.
@@ -36,6 +36,14 @@ Use merged rule in Step 2 to guide LLM to generate data.
 ```bash
 python llm_generation.py --input_file ./data/sampled_30.csv --output_file ./data/synthetic_data.csv --consistency_rules_file ./outputs/consistency_result.jsonl
 ```
+We provide a typical synthetic data from Disease(N=30) for convenience, so that you can run the following command directly.
+
+## 🧪 Evaluation(with Component 2: Dual-Granularity Filtering)
+
+
+
+
+
 
 ## 📊 Results
 ![Results](./pics/result.png)
