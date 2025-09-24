@@ -1,5 +1,5 @@
-# 🚀 Project Name
-Official implementation of ReFine:
+# 🚀 ReFine
+Official implementation of "LIMITED REFERENCE, RELIABLE GENERATION: A TWO-COMPONENT FRAMEWORK FOR TABULAR DATA GENERATION IN LOW-DATA REGIMES"
 
 
 ## 🌟 Main Contributions
