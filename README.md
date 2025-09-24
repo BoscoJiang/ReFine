@@ -45,7 +45,7 @@ Use merged rules in Step 2 to guide LLM to generate data.
 ```bash
 python llm_generation.py --input_file ./data/sampled_30.csv --output_file ./data/synthetic_data.csv --consistency_rules_file ./outputs/consistency_result.jsonl
 ```
-We provide a typical synthetic data from Disease(N=30) in `./data` for convenience, so that you can run the following command directly.
+We provide a typical synthetic data from Disease(N=30) in `./data` for convenience(`./data/synthetic_data`), so that you can run the following command directly.
 
 ## 🧪 Evaluation(with Component II: Dual-Granularity Filtering)
 ```bash
