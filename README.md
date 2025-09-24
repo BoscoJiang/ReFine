@@ -14,7 +14,7 @@ Official implementation of ReFine:
 
 ## 📂 Synthetic data generation(Component I: Rules-Guided Generation)
 
-Before generating synthetic data, make sure you have changed api_key and base_url in all three files.
+Before generating synthetic data, make sure you have changed `api_key` and `base_url` in all three files.
 ```
 '''####### Your API key and base url ########'''
 client = OpenAI(
