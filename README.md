@@ -16,7 +16,11 @@ Official implementation of ReFine:
 
 Before generating synthetic data, make sure you have changed api_key and base_url in all three files.
 ```
-
+'''####### Your API key and base url ########'''
+client = OpenAI(
+    api_key="Your api key",
+    base_url="Your chosen base_url"
+)
 ```
 
 ### :one: Rule Extraction & Generation
