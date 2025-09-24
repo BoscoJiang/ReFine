@@ -14,6 +14,11 @@ Official implementation of ReFine:
 
 ## 📂 Synthetic data generation(Component I: Rules-Guided Generation)
 
+Before generating synthetic data, make sure you have changed api_key and base_url in all three files.
+```
+
+```
+
 ### :one: Rule Extraction & Generation
 Extract & generate rules.
 
@@ -36,7 +41,7 @@ Use merged rule in Step 2 to guide LLM to generate data.
 ```bash
 python llm_generation.py --input_file ./data/sampled_30.csv --output_file ./data/synthetic_data.csv --consistency_rules_file ./outputs/consistency_result.jsonl
 ```
-We provide a typical synthetic data from Disease(N=30) for convenience, so that you can run the following command directly.
+We provide a typical synthetic data from Disease(N=30) in `./data` for convenience, so that you can run the following command directly.
 
 ## 🧪 Evaluation(with Component II: Dual-Granularity Filtering)
 
