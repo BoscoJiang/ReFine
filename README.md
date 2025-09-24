@@ -51,11 +51,11 @@ We provide a typical synthetic data from Disease(N=30) in `./data` for convenien
 ```bash
 python test_with_filtering_demo.py --df_train ./data/sampled_30.csv --df_syn /data/synthetic_data.csv --df_test ./data/test.csv --filter --output_file ./data/filtered.csv
 ```
-`--df_train`: Training data path;\n
-`--df_syn`: Synthetic data path;
-`--df_test`: Testing data path;
-`--filter`: Whether to use Dual-Granularity Filtering;
-`--output_file`: Data after filtering;
+* `--df_train`: Training data path;
+* `--df_syn`: Synthetic data path;
+* `--df_test`: Testing data path;
+* `--filter`: Whether to use Dual-Granularity Filtering;
+* `--output_file`: Data after filtering;
 
 
 
