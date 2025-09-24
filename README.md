@@ -18,7 +18,7 @@ Official implementation of ReFine:
 Extract & generate rules.
 
 ```bash
-python rf_llm.py --k 3 --input_file ./data/sampled_30.csv --output_file ./outputs/llm_generated_rules.jsonl
+python extraction_generalization.py --k 3 --input_file ./data/sampled_30.csv --output_file ./outputs/llm_generated_rules.jsonl
 ```
 You can try with your own data by specifying the `--input_file` argument, and the number of best decision trees by `--k`.
 
