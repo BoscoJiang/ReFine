@@ -40,7 +40,7 @@ python denoising.py --input_file ./outputs/rule_set_samples.jsonl --output_file 
 ```
 Final denoised rule is saved in `./outputs/consistency_result.jsonl`
 ### :three: Tabular Data Generation
-Use merged rules in Step 2 to guide LLM to generate data.
+Use merged rules in :two to guide LLM to generate data.
 
 ```bash
 python llm_generation.py --input_file ./data/sampled_30.csv --output_file ./data/synthetic_data.csv --consistency_rules_file ./outputs/consistency_result.jsonl
