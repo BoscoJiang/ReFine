@@ -1,12 +1,12 @@
 # 🚀 ReFine
-Official implementation of "LIMITED REFERENCE, RELIABLE GENERATION: A TWO-COMPONENT FRAMEWORK FOR TABULAR DATA GENERATION IN LOW-DATA REGIMES"
+Official implementation of "Rule-Guided Tabular Data Generation with Dual-Granularity Filtering"
 
 
 ## 🌟 Main Contributions
 
 :one: We identify two key challenges of LLM in tabular data generation in low-data regimes: (i) distributional drift of the synthetic data; and (ii) localized redundancy in the synthetic data. 
 
-:two: To address the two challenges, we propose ReFine1, a framework that constructs association rules to guide tabular data generation, and applies proxy-based distribution estimation with dual-granularity curation to correct localized redundancy.
+:two: To address the two challenges, we propose ReFine, a framework that constructs association rules to guide tabular data generation, and applies proxy-based distribution estimation with dual-granularity curation to correct localized redundancy.
 
 :three: Experimental results demonstrate that ReFine consistently outperforms strong baselines, achieving up to 0.44 absolute gain in R2 for regression and 10% relative improvement in F1 for classification. Comprehensive ablations further highlight the respective contributions of Rules-Guided Generation and Dual-Granularity Filtering components.
 
