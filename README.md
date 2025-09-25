@@ -8,7 +8,7 @@ Official implementation of "Rule-Guided Tabular Data Generation with Dual-Granul
 
 :two: To address the two challenges, we propose ReFine, a framework that constructs association rules to guide tabular data generation, and applies proxy-based distribution estimation with dual-granularity curation to correct localized redundancy.
 
-:three: Experimental results demonstrate that ReFine consistently outperforms strong baselines, achieving up to 0.44 absolute gain in R2 for regression and 10% relative improvement in F1 for classification. Comprehensive ablations further highlight the respective contributions of Rules-Guided Generation and Dual-Granularity Filtering components.
+:three: Experimental results demonstrate that ReFine consistently outperforms strong baselines, achieving up to 0.36 absolute gain in R2 for regression and 7.5% relative improvement in F1 for classification. Comprehensive ablations further highlight the respective contributions of Rules-Guided Generation and Dual-Granularity Filtering components.
 
 ---
 
