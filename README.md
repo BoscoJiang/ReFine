@@ -1,5 +1,5 @@
 # 🚀 ReFine
-Official implementation of "Rule-Guided Tabular Data Generation with Dual-Granularity Filtering"
+Official implementation of "Limited Reference, Reliable Generation: Rule-Guided Tabular Data Generation with Dual-Granularity Filtering"
 
 
 ## 🌟 Main Contributions
