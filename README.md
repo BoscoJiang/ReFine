@@ -1,6 +1,8 @@
 # 🚀 ReFine
-Official implementation of "Limited Reference, Reliable Generation: Rule-Guided Tabular Data Generation with Dual-Granularity Filtering"
 
+Official implementation of **"Limited Reference, Reliable Generation: Rule-Guided Tabular Data Generation with Dual-Granularity Filtering"**.
+
+🎉 Our paper has been accepted for publication in **Information Processing & Management (IP&M)**!
 
 ## 🌟 Main Contributions
 
